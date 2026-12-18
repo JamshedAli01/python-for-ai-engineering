@@ -23,12 +23,22 @@ question. Here’s a shortened view of the current layout:
 ```text
 python_for_ai_engineering/
 ├── 01-basics/
+│   ├── first_program.py
+│   └── variables.py
 ├── 02-operators-conditions-loops/
+│   ├── operators.py
+│   └── for_loop.py
+├── 03-strings-in-python/
+│   ├── operations_on_strings.py
+│   └── string_functions.py
 ├── tasks/
 │   ├── task1/
-│   │   └── 01_string_formatting.py
-│   └── task2/
-│       └── 01_salary_deductions.py
+│   │   ├── 01_string_formatting.py
+│   │   └── 02_celsius_to_fahrenheit.py
+│   ├── task2/
+│   │   ├── 01_salary_deductions.py
+│   │   └── 05_fibonacci_series.py
+│   └── ...
 ├── LICENSE
 └── README.md
 ```
@@ -71,3 +81,7 @@ and work toward the tools and concepts used in AI engineering.
 These are personal notes and small runnable examples—not a finished course or
 library. The goal is to learn by writing code, keep useful concepts organized,
 and have a reference for future projects.
+
+## ⭐ Support
+
+If you find this repository useful, feel free to give it a star.
