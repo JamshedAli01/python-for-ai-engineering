@@ -18,27 +18,31 @@ expand, and revisit as the learning journey continues.
 
 Examples are grouped by topic. Each practice task has its own folder under
 `tasks/`, with one Python file per exercise and a comment describing the
-question. Here’s a shortened view of the current layout:
+question. Here’s an abbreviated view of the repository layout:
 
 ```text
-python_for_ai_engineering/
+.
 ├── 01-basics/
 │   ├── first_program.py
-│   └── variables.py
+│   └── ...
 ├── 02-operators-conditions-loops/
 │   ├── operators.py
-│   └── for_loop.py
+│   └── ...
 ├── 03-strings-in-python/
 │   ├── operations_on_strings.py
-│   └── string_functions.py
+│   └── ...
 ├── tasks/
 │   ├── task1/
 │   │   ├── 01_string_formatting.py
-│   │   └── 02_celsius_to_fahrenheit.py
+│   │   └── ...
 │   ├── task2/
 │   │   ├── 01_salary_deductions.py
-│   │   └── 05_fibonacci_series.py
-│   └── ...
+│   │   └── ...
+│   └── task3/
+│       ├── 01_reverse_number_pattern.py
+│       ├── ...
+│       └── 20_remove_duplicate_characters.py
+├── .gitignore
 ├── LICENSE
 └── README.md
 ```
@@ -49,6 +53,7 @@ I’ll use this list to track completed practice tasks:
 
 - [x] **Task 1 — Python basics** — [10 exercises](tasks/task1/)
 - [x] **Task 2 — Operators, conditions, and loops** — [16 exercises](tasks/task2/)
+- [x] **Task 3 — Pattern printing, series, and strings** — [20 exercises](tasks/task3/)
 
 ## 🚀 Running an example
 
@@ -69,6 +74,12 @@ Task 2 exercises are run in the same way:
 
 ```bash
 python tasks/task2/05_fibonacci_series.py
+```
+
+Task 3 exercises are organized individually in a folder:
+
+```bash
+python tasks/task3/01_reverse_number_pattern.py
 ```
 
 ## 🗺️ Learning roadmap
