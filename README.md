@@ -33,15 +33,15 @@ question. Here’s an abbreviated view of the repository layout:
 │   └── ...
 ├── tasks/
 │   ├── task1/
-│   │   ├── 01_string_formatting.py
+│   │   ├── 01_format_strings.py
 │   │   └── ...
 │   ├── task2/
-│   │   ├── 01_salary_deductions.py
+│   │   ├── 01_net_salary.py
 │   │   └── ...
 │   └── task3/
-│       ├── 01_reverse_number_pattern.py
+│       ├── 01_reverse_pattern.py
 │       ├── ...
-│       └── 20_remove_duplicate_characters.py
+│       └── 20_unique_characters.py
 ├── .gitignore
 ├── LICENSE
 └── README.md
@@ -54,6 +54,7 @@ I’ll use this list to track completed practice tasks:
 - [x] **Task 1 — Python basics** — [10 exercises](tasks/task1/)
 - [x] **Task 2 — Operators, conditions, and loops** — [16 exercises](tasks/task2/)
 - [x] **Task 3 — Pattern printing, series, and strings** — [20 exercises](tasks/task3/)
+- [x] **Task 4 — Lists** — [15 exercises](tasks/task4/)
 
 ## 🚀 Running an example
 
@@ -67,19 +68,19 @@ You can run other Python files from their respective folders in the same way.
 Each exercise is in its own file. For example, run the first one with:
 
 ```bash
-python tasks/task1/01_string_formatting.py
+python tasks/task1/01_format_strings.py
 ```
 
 Task 2 exercises are run in the same way:
 
 ```bash
-python tasks/task2/05_fibonacci_series.py
+python tasks/task2/05_fibonacci.py
 ```
 
 Task 3 exercises are organized individually in a folder:
 
 ```bash
-python tasks/task3/01_reverse_number_pattern.py
+python tasks/task3/01_reverse_pattern.py
 ```
 
 ## 🗺️ Learning roadmap
